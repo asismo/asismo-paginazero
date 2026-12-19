@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PáginaZero · Fanzines que enseñan a hacer cómic</title>
+<meta name="claude:search" content="Web de presentación de PáginaZero: fanzines de bolsillo a precio reducido y un curso online gratuito para aprender todo lo del cómic que no es dibujar, como historia, composición y ritmo. Portada con una tablet y fanzines flotando, fanzines que se abren como cuadernillos, un cómic de ejemplo y precios. Modo claro y oscuro, español e inglés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+/* Blanco y tinta, con las tres cartulinas de las guías. La noche de Kerath para la parte digital. Una familia: Instrument Sans. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1116);--ink:light-dark(#15171c,#f2f1ee);--soft:light-dark(#62656e,#a2a5ae);--stage:light-dark(#f2f1ee,#171a21);--rule:light-dark(#e3e2de,#2a2e38);--chip:light-dark(#f2f1ee,#1d2029);--y:#F2C94C;--c:#E8735A;--b:#6FA8DC;--night:#0e1322;--pc:#FFC93C;--pci:#111111;--logo:light-dark(#111111,#ffffff);--navh:60px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:600;font-stretch:80%;letter-spacing:-.028em;line-height:1.02;margin:0 0 .4em}
+h2{font-size:clamp(38px,5.4vw,70px)}h3{font-size:clamp(22px,2vw,28px);letter-spacing:-.015em}
+p{margin:0 0 1em;max-width:60ch}a{color:inherit}img,svg{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+.band{padding-block:clamp(72px,10vw,150px);padding-inline:max(5vw,20px)}
+.in{max-width:1240px;margin:0 auto}
+.side{font-size:15px;font-weight:600;margin:0 0 14px}
+:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+body.vopen .fl,body.vopen .gs{animation-play-state:paused}
+.lg{display:inline-flex;align-items:center;gap:.5em;font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;letter-spacing:.01em;text-transform:uppercase;color:var(--logo);line-height:1;white-space:nowrap}
+.lg .z{font-style:normal;color:#FFC93C}
+.clg .z{font-style:normal;color:#fff}
+.lg svg{width:1.75em;height:1.75em;flex:none}
+.clg{display:flex!important;align-items:center;gap:.45em;text-transform:uppercase;font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700!important;letter-spacing:.02em;opacity:1!important;color:#111111;line-height:1}
+.clg svg{width:1.9em;height:1.9em;flex:none}
+[data-en-only]{display:none}html[lang=en] [data-en-only]{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="pcm" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" style="fill:var(--pc,#FFC93C)"/><g transform="translate(50,50) scale(.8) translate(-51,-50)" fill="none" style="stroke:var(--pci,#111111)" stroke-width="5"><path d="M50 16H60L76 32V84H50M60 16V32H76"/><path stroke-dasharray="11 6" d="M50 84H26V16H50"/><path d="M36 39h5v5h-5zM46 39h5v5h-5zM51 39h5v5h-5zM56 39h5v5h-5zM61 39h5v5h-5zM36 64h5v5h-5zM46 64h5v5h-5zM51 64h5v5h-5zM56 64h5v5h-5zM61 64h5v5h-5zM56 44h5v5h-5zM51 49h5v5h-5zM46 54h5v5h-5zM41 59h5v5h-5z" stroke="none" style="fill:var(--pci,#111111)"/></g></symbol>
+</defs></svg>
+
+<!-- Navegación: marca, secciones deslizables y ajustes -->
+<style>
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--rule)}
+.nav .in{display:flex;align-items:center;gap:clamp(10px,2vw,24px);height:var(--navh);padding-inline:max(5vw,16px)}
+.brand{text-decoration:none;font-size:17px;flex:none;min-height:44px}
+.mk{position:relative;width:24px;height:32px;flex:none;border-radius:2px 4px 4px 2px;background:var(--y);color:#15171c;display:grid;place-items:center;font-weight:700;font-stretch:75%;font-size:20px;line-height:1;box-shadow:2px 2px 0 var(--c),4px 4px 0 var(--b)}
+
+.chips{flex:1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px 0;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);justify-content:safe center}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;text-decoration:none;font-size:15px;font-weight:500;color:var(--soft);padding:9px 14px;border-radius:999px;transition:background .25s,color .25s;white-space:nowrap}
+.chips a:hover{color:var(--ink)}
+.chips a.on{background:var(--ink);color:var(--bg)}
+.tools{display:flex;gap:6px;flex:none}
+.tools button{height:40px;min-width:40px;padding:0 10px;border-radius:999px;border:1px solid var(--rule);background:transparent;font-size:13px;font-weight:700;letter-spacing:.02em;display:grid;place-items:center}
+.tools svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+@media(max-width:720px){.brand span.nm{display:none}.chips{justify-content:flex-start}}
+</style>
+<header class="nav" id="nav"><div class="in">
+  <a class="brand lg" href="#top" data-go="top" aria-label="PáginaZero" data-ta="aria-label:brandA"><svg aria-hidden="true"><use href="#pcm"/></svg><span class="nm" data-brand>Página<i class="z">Zero</i></span></a>
+  <nav class="chips" id="chips" aria-label="Secciones">
+    <a href="#top" data-go="top" data-t="n0">Inicio</a><a href="#papel" data-go="papel" data-t="n2">Fanzines</a><a href="#pantalla" data-go="pantalla" data-t="n1">Curso</a><a href="#kerath" data-go="kerath">Kerath</a><a href="#precio" data-go="precio" data-t="n4">Precio</a>
+  </nav>
+  <div class="tools"><button id="lang" aria-label="Switch to English">EN</button><button id="theme" aria-label="Cambiar a modo oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="ticon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div>
+</div></header>
+
+<!-- Portada: tablet y guías flotando en el espacio -->
+<style>
+.hero{padding-top:clamp(48px,7vw,104px);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.hero h1{font-size:clamp(50px,8.4vw,124px);font-stretch:76%;letter-spacing:-.038em;line-height:.95;margin:0}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--soft)}
+.lede{font-size:clamp(19px,1.6vw,22px);line-height:1.5;margin:0 0 26px}
+.brandline{font-size:clamp(22px,2.4vw,30px);margin:0 0 clamp(18px,2.5vw,30px)}
+.hero h1{font-size:clamp(46px,7.4vw,112px)!important}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,24px);margin-top:clamp(36px,5vw,64px)}
+.keys div{border-top:1px solid var(--ink);padding-top:14px}
+.keys b{display:block;font-size:clamp(20px,2vw,26px);font-weight:600;font-stretch:82%;letter-spacing:-.02em;line-height:1.1}
+.keys span{color:var(--soft);font-size:15px}
+@media(max-width:620px){.keys{grid-template-columns:minmax(0,1fr)}}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:16px;border:0;transition:transform .2s}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--rule)}
+.btn:hover{transform:translateY(-1px)}
+.space{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.space:active{cursor:grabbing}
+.stage{margin-top:clamp(40px,6vw,80px);background:radial-gradient(120% 90% at 50% 0%,light-dark(#ffffff,#22263a) 0%,var(--stage) 60%);border-radius:28px 28px 0 0;overflow:hidden;perspective:1700px}
+.scene{position:relative;max-width:1180px;margin:0 auto;aspect-ratio:16/8.4;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.scene.drag,.scn.drag{transition:none}
+.fl{transform-style:preserve-3d;transform:translateZ(var(--z,0px))}
+.fl{position:absolute;animation:flo 7s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes flo{50%{translate:0 -12px}}
+.gs{position:absolute;left:8%;right:8%;bottom:-9%;height:7%;border-radius:50%;background:rgba(15,19,34,.28);filter:blur(14px);animation:gsh 7s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes gsh{50%{transform:scale(.86);opacity:.65}}
+.tab{left:7%;top:13%;width:54%;--z:-90px}
+.tab .dev{position:relative;border-radius:clamp(14px,2vw,28px);background:#14161c;padding:2.1%;transform:rotateY(24deg) rotateX(12deg) rotateZ(-4deg);box-shadow:inset 0 0 0 1.5px #343844,6px 8px 0 -1px #0a0b0f,0 60px 90px -40px rgba(15,19,34,.6)}
+.tab .dev::before{content:"";position:absolute;left:50%;top:.9%;width:.7%;aspect-ratio:1;border-radius:50%;background:#2c3040}
+.tab img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 0;border-radius:clamp(6px,1vw,12px)}
+.tab .gs{bottom:-14%}
+.gz{position:relative;aspect-ratio:105/148;border-radius:2px 5px 5px 2px;padding:9% 8%;color:#15171c;display:flex;flex-direction:column;container-type:inline-size;background-image:linear-gradient(100deg,rgba(0,0,0,.14),rgba(0,0,0,0) 9%,rgba(255,255,255,.24) 58%,rgba(0,0,0,.06));box-shadow:1px 1px 0 #f3f0e8,2px 2px 0 #e6e2d8,3px 3px 0 #d9d4c8,4px 4px 0 #cbc5b8,0 30px 44px -18px rgba(15,19,34,.5)}
+.gz::before{content:"";position:absolute;left:3%;top:22%;width:1.4%;height:56%;background:linear-gradient(#8b8f99 0 13%,transparent 13% 87%,#8b8f99 87%)}
+.gz small{font-size:6cqw;font-weight:600;opacity:.75}
+.gz b{font-size:31cqw;font-weight:700;font-stretch:75%;letter-spacing:-.04em;line-height:1;margin-top:auto}
+.gz em{font-style:normal;font-size:8cqw;font-weight:600;line-height:1.2;margin-top:4%}
+.h3,.h2,.h1{width:15.5%;top:24%}
+.h3 .gz,.h2 .gz,.h1 .gz{transform-origin:50% 115%}
+.h1{left:60%;--z:40px;--d:-1s}.h1 .gz{background-color:var(--y);transform:rotateY(-10deg) rotateX(10deg) rotateZ(-14deg)}
+.h2{left:67%;top:21%;--z:90px;--d:-5s}.h2 .gz{background-color:var(--c);transform:rotateY(-10deg) rotateX(10deg) rotateZ(-2deg)}
+.h3{left:74%;--z:140px;--d:-2.5s}.h3 .gz{background-color:var(--b);transform:rotateY(-10deg) rotateX(10deg) rotateZ(10deg)}
+@media(max-width:860px){
+  .hero .top{grid-template-columns:minmax(0,1fr)}
+  .scene{aspect-ratio:4/4.7}
+  .tab{left:4%;top:4%;width:82%}
+  .h3,.h2,.h1{width:27%;top:50%}
+  .h1{left:26%}.h2{left:37%;top:47%}.h3{left:48%}
+}
+</style>
+<section class="hero band" id="top">
+  <div class="in">
+    <div class="top">
+      <div><p class="brandline lg"><svg aria-hidden="true"><use href="#pcm"/></svg><span data-brand>Página<i class="z">Zero</i></span></p>
+      <h1><span data-t="h1a">Todo lo que tu cómic necesita</span><span class="l2" data-t="h1b">antes de dibujarlo.</span></h1></div>
+      <div>
+        <p class="lede" data-t="lede">Fanzines de bolsillo a 2 € y un curso online gratuito para aprender historia, composición y ritmo. No es un curso de dibujo: es todo lo demás.</p>
+        <div class="btns"><a class="btn" href="#papel" data-go="papel" data-t="b2">Ver los fanzines</a><a class="btn ghost" href="#pantalla" data-go="pantalla" data-t="b1">Entrar al curso</a></div>
+      </div>
+    </div>
+    <div class="keys">
+      <div><b data-t="k1b">Fanzines A6 · 2 €</b><span data-t="k1s">Dieciséis páginas en formato cómic, para tener al lado mientras dibujas.</span></div>
+      <div><b data-t="k2b">Curso online · gratis</b><span data-t="k2s">Ocho talleres sobre un mapa, sin registro.</span></div>
+      <div><b data-t="k3b">Un ejemplo real</b><span data-t="k3s">La llama de Kerath, hecho cómic siguiendo el método.</span></div>
+    </div>
+  </div>
+  <div class="stage space" id="stage">
+    <div class="scene" id="scene" role="img" aria-label="Una tablet con el curso abierto y los tres fanzines de PáginaZero flotando a su lado" data-ta="aria-label:sceneA">
+      <div class="fl tab" style="--d:-3.5s"><span class="gs"></span><div class="dev"><img src="img/comic-portada.webp" alt=""></div></div>
+      <div class="fl h1"><span class="gs"></span><div class="gz"><small class="clg"><svg aria-hidden="true"><use href="#pcm"/></svg><span>Página<i class="z">Zero</i></span></small><b>Nº1</b><em>De la idea a la página</em></div></div>
+      <div class="fl h2"><span class="gs"></span><div class="gz"><small class="clg"><svg aria-hidden="true"><use href="#pcm"/></svg><span>Página<i class="z">Zero</i></span></small><b>Nº2</b><em>Cámara y composición</em></div></div>
+      <div class="fl h3"><span class="gs"></span><div class="gz"><small class="clg"><svg aria-hidden="true"><use href="#pcm"/></svg><span>Página<i class="z">Zero</i></span></small><b>Nº3</b><em>Ritmo y formato</em></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Qué es (y qué no es) -->
+<style>
+.what .big{font-size:clamp(36px,5.2vw,72px);font-weight:600;font-stretch:78%;letter-spacing:-.035em;line-height:1;max-width:18ch;margin:0 0 .5em}
+.what .big span{display:block;color:var(--soft)}
+.what .why{font-size:clamp(19px,1.7vw,22px);line-height:1.55;max-width:62ch;margin:0 0 clamp(40px,5vw,72px)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,64px)}
+.facts div{border-top:1px solid var(--ink);padding-top:18px}
+.facts h3{font-size:21px;margin-bottom:8px}
+.facts p{font-size:17px;margin:0;color:var(--soft)}
+.facts .yes{border-top:3px solid var(--y)}
+@media(max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="what band">
+  <div class="in">
+    <h2 class="big"><b style="font-weight:inherit" data-t="w1">No es un curso de dibujo.</b><span data-t="w2">Es lo que pasa antes de dibujar.</span></h2>
+    <p class="why" data-t="why">Cuando empiezas a hacer cómic tienes un popurrí en la cabeza: un mundo enorme, demasiados personajes y una historia que no termina de funcionar o que necesita más páginas de las que puedes dibujar. Al final, se queda en el cajón. PáginaZero cubre ese hueco: te ayuda a dar forma y estructura a lo que ya tienes para que te pongas a trabajar sin incertidumbre. Gratis, y hecho con el cuidado de un curso de pago.</p>
+    <div class="facts">
+      <div><h3 data-t="x1h">No te enseña a dibujar</h3><p data-t="x1p">Da por hecho que ya dibujas, como sea, y se ocupa de todo lo que va antes del lápiz.</p></div>
+      <div><h3 data-t="x2h">Ni es un manual de guion</h3><p data-t="x2p">Nada de teoría por la teoría: lo justo para decidir en cada paso y seguir adelante.</p></div>
+      <div class="yes"><h3 data-t="x3h">Es estructura para empezar</h3><p data-t="x3p">Ordenar tu mundo, recortar la historia hasta que quepa y salir con un plan de páginas listo para dibujar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Estilos del cuadernillo abierto (visor) -->
+<style>
+.slot{position:relative;display:block;aspect-ratio:210/148;perspective:2200px;container-type:inline-size;text-align:left}
+.bk{position:absolute;top:0;left:50%;width:50%;height:100%;transform:translateX(-50%);transform-style:preserve-3d;transition:transform 1.3s cubic-bezier(.55,.05,.25,1)}
+.slot.open .bk{transform:translateX(0)}
+.pg{position:absolute;inset:0;background:#fffefb;color:#15171c;border-radius:0 5px 5px 0;padding:clamp(22px,7%,40px) clamp(20px,6.5%,36px);box-shadow:0 1px 1px rgba(0,0,0,.1),0 30px 50px -22px rgba(0,0,0,.5);display:flex;flex-direction:column;overflow:hidden;opacity:0;transition:opacity .4s .5s}
+.pg::before{content:"";position:absolute;left:0;top:0;bottom:0;width:14%;background:linear-gradient(90deg,rgba(0,0,0,.1),transparent)}
+.slot.open .pg{opacity:1}
+.pg .k{font-size:13px;font-weight:600;color:#62656e;margin-bottom:10px}
+.pg h3{font-size:clamp(22px,4cqw,32px);margin:0 0 .45em;color:#15171c}
+.pg p{margin:0 0 .9em;font-size:clamp(15px,2cqw,18px);line-height:1.5}
+.pg ul{list-style:none;margin:auto 0 0;padding:0;display:grid;gap:7px;font-weight:600;font-size:15px}
+.pg ul li::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--tc);margin-right:10px;vertical-align:middle}
+.cv{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;transition:transform 1.3s cubic-bezier(.55,.05,.25,1)}
+.slot.open .cv{transform:rotateY(-178deg)}
+.f,.b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:2px 5px 5px 2px;overflow:hidden}
+.f{background-color:var(--tc);background-image:linear-gradient(100deg,rgba(0,0,0,.14),rgba(0,0,0,0) 8%,rgba(255,255,255,.22) 58%,rgba(0,0,0,.06));color:#15171c;padding:7cqw 6cqw;display:flex;flex-direction:column;box-shadow:0 1px 1px rgba(0,0,0,.12),0 30px 50px -20px rgba(0,0,0,.55)}
+.f::before{content:"";position:absolute;left:1.2cqw;top:22%;width:.6cqw;height:56%;background:linear-gradient(#8b8f99 0 13%,transparent 13% 87%,#8b8f99 87%)}
+.f small{font-size:2.6cqw;font-weight:600;opacity:.75}
+.f b{font-size:15cqw;font-weight:700;font-stretch:75%;letter-spacing:-.04em;line-height:1;margin-top:auto}
+.f em{font-style:normal;font-size:3.6cqw;font-weight:600;line-height:1.2;margin-top:2cqw}
+.f .art{display:none;position:absolute;inset:0;width:100%;height:100%}
+.f .kt{display:none}
+.b{transform:rotateY(180deg);background:color-mix(in srgb,var(--tc) 55%,#fffefb);color:#15171c;padding:7cqw 6cqw;display:flex;flex-direction:column;font-size:2.8cqw}
+.b b{font-size:9cqw;font-weight:700;font-stretch:75%;letter-spacing:-.03em;line-height:1}
+.b .t{font-weight:600;font-size:3.4cqw;margin-top:1.5cqw;line-height:1.2}
+.b .spec{margin-top:3cqw;color:#3b3e46}
+.b .own{margin-top:auto;font-size:2.6cqw;color:#3b3e46}
+.b .own i{display:block;border-bottom:1px solid #15171c;height:5cqw;margin-top:1cqw}
+/* Variante Kerath */
+.slot.kz .f{color:#f2f1ee;padding:0}
+.slot.kz .f::before,.slot.kz .f small,.slot.kz .f b,.slot.kz .f em{display:none}
+.slot.kz .f .art{display:block}
+.slot.kz .f .kt{display:block;position:relative;margin-top:auto;padding:0 6cqw 6cqw}
+.kt small{display:block!important;font-size:2.6cqw;opacity:.8;margin-bottom:1cqw}
+.kt strong{display:block;font-size:7.5cqw;font-weight:700;font-stretch:75%;letter-spacing:-.035em;line-height:.95}
+.slot.kz .b{background:#1d2440;color:#eceae4}
+.slot.kz .b .spec,.slot.kz .b .own{color:#b4b8c6}
+.slot.kz .b .own i{display:none}
+.slot.kz .pg ul{display:none}
+/* Páginas interiores */
+.pin{position:absolute;inset:0;background:#fffefb;color:#15171c;padding:clamp(20px,7%,40px) clamp(18px,6.5%,36px) clamp(18px,6%,34px);display:flex;flex-direction:column;overflow:hidden}
+.pin .k{font-size:clamp(11px,1.35cqw,13px);font-weight:600;color:#62656e;margin-bottom:.8em}
+.pin h3{font-size:clamp(23px,4.4cqw,38px);margin:0 0 .5em;color:#15171c;line-height:1.05}
+.pin p{margin:0 0 .8em;font-size:clamp(15.5px,2.6cqw,22px);line-height:1.5;max-width:none}
+.pin .spec{margin-top:auto;font-weight:700;font-size:clamp(13px,1.7cqw,16px)}
+.pin .spec+.fol{margin-top:.1em}
+.pin .fol{margin-top:auto;font-size:clamp(56px,11cqw,104px);font-weight:700;font-stretch:75%;letter-spacing:-.04em;line-height:.8;color:color-mix(in srgb,var(--tc) 70%,#fffefb)}
+.pin.r .fol{align-self:flex-end}.pin.l .fol{align-self:flex-start}
+.slot.kz .pin .fol{color:#e4c9a8}
+.pin .big{font-size:clamp(40px,8cqw,72px);font-weight:700;font-stretch:75%;letter-spacing:-.04em;line-height:1;color:var(--tc);margin-bottom:.15em}
+.slot.kz .pin .big{color:#c0532f}
+.pg{padding:0;opacity:1}
+.pg::before{z-index:1}
+.lpg{position:absolute;top:0;bottom:0;right:100%;width:100%;transform:translateZ(2px);opacity:0;pointer-events:none;border-radius:5px 0 0 5px;overflow:hidden;box-shadow:0 30px 50px -22px rgba(0,0,0,.5)}
+.lpg.on{opacity:1}
+.lpg::after{content:"";position:absolute;right:0;top:0;bottom:0;width:14%;background:linear-gradient(270deg,rgba(0,0,0,.1),transparent);z-index:1}
+.leaf{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;transform:translateZ(3px) rotateY(0deg);visibility:hidden;pointer-events:none}
+.leaf.on{visibility:visible}
+.leaf.anim{transition:transform 1s cubic-bezier(.45,.05,.25,1)}
+.lf,.lb{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;box-shadow:0 10px 30px -10px rgba(0,0,0,.35)}
+.lf{border-radius:0 5px 5px 0}.lb{transform:rotateY(180deg);border-radius:5px 0 0 5px}
+.vnav{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;opacity:0;transition:opacity .4s}
+.ov.ready .vnav{opacity:1}
+.vnav button{width:48px;height:48px;border-radius:50%;border:0;background:#f2f1ee;color:#15171c;font-size:22px;line-height:1;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.vnav button:disabled{opacity:.35;cursor:default}
+.vnav span{color:#f2f1ee;font-weight:600;font-size:15px;min-width:52px;text-align:center}
+/* Visor */
+.ov{user-select:none;-webkit-user-select:none;--pw:min(430px,44vw,calc((100vh - 200px)*.7095));touch-action:none;position:fixed;inset:0;z-index:80;background:rgba(10,13,24,.82);opacity:0;visibility:hidden;transition:opacity .5s ease,visibility .5s;will-change:opacity;overflow:hidden}
+.ov.show{opacity:1;visibility:visible}
+.ov .slot.open .cv{transform:rotateY(-180deg)}
+.ov .slot.deep .cv{visibility:hidden}
+.ov .slot{position:absolute;left:50%;top:calc(50% - 28px);width:calc(var(--pw)*2);transform:translate(-50%,-47%) scale(.9);opacity:0;transition:transform .8s cubic-bezier(.22,.8,.25,1),opacity .6s ease;cursor:default;will-change:transform}
+.ov.show .slot{transform:translate(-50%,-50%);opacity:1}
+.xbtn{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#f2f1ee;color:#15171c;font-size:24px;line-height:1;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.ovtip{position:absolute;bottom:12px;font-size:13px!important;opacity:.8;left:50%;transform:translateX(-50%);color:#e3e4ea;font-size:15px;white-space:nowrap;margin:0}
+@media(max-width:620px){
+  .ov{--pw:min(86vw,calc((100vh - 230px)*.7095))}
+  .ov .slot.open .bk{transform:translateX(-50%)}
+}
+</style>
+
+<!-- En papel: tres fanzines flotando -->
+<style>
+.ana{background:var(--stage);overflow:hidden}
+.ana .side{color:light-dark(#a8761a,var(--y))}
+.ana .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.ana .head p{margin:0;color:var(--soft);font-size:19px}
+.ana .note{color:var(--soft);font-size:15px;margin-top:10px}
+.float{position:relative;height:clamp(360px,44vw,560px);margin-top:clamp(20px,4vw,48px);perspective:1500px}
+.scn{pointer-events:none;position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.fz{pointer-events:auto;position:absolute;width:clamp(150px,20vw,260px);border:0;padding:0;background:none;transform:translate(-50%,-50%) translateZ(var(--fzz,0px));transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.75,.2,1),opacity .5s ease}
+.fz .fl{position:relative;display:block}
+.fz .gz{transform:rotate(var(--r));transition:transform .5s cubic-bezier(.2,.75,.2,1)}
+.fz:hover .gz{transform:rotate(var(--r)) translateY(-8px) scale(1.03)}
+.fz.gone{opacity:.25}
+.fz[data-g="0"]{left:31%;top:52%;z-index:3;--fzz:70px}.fz[data-g="0"] .gz{background-color:var(--y)}
+.fz[data-g="1"]{left:50%;top:45%;z-index:2}.fz[data-g="1"] .gz{background-color:var(--c)}
+.fz[data-g="2"]{left:69%;top:55%;z-index:1;--fzz:-70px}.fz[data-g="2"] .gz{background-color:var(--b)}
+.tip{position:absolute;left:50%;bottom:0;transform:translateX(-50%);font-size:15px;color:var(--soft);width:min(92%,520px);text-align:center;margin:0}
+@media(max-width:900px){.ana .head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.float{height:600px}.fz{width:min(46vw,190px)}.fz[data-g="0"]{left:31%;top:25%}.fz[data-g="1"]{left:69%;top:43%}.fz[data-g="2"]{left:38%;top:73%;z-index:4}.tip{bottom:-30px}}
+</style>
+<section class="ana band" id="papel">
+  <div class="in">
+    <div class="head"><div><p class="side" data-t="aSide">Los fanzines</p><h2 data-t="aH">Fanzines que enseñan a hacer cómic.</h2></div><div><p data-t="aP">Una colección de fanzines A6 de dieciséis páginas, a 2 € cada uno. Cada número resuelve un problema concreto, en formato cómic. El primer ciclo, Empezar, son tres números para pasar de la idea a la página; los ciclos Crecer y Salir al mundo ya están en camino. Toca uno para abrirlo.</p><p class="note" data-en-only>The zines are printed in Spanish.</p></div></div>
+    <div class="float space" id="fspace"><div class="scn" id="fscn">
+      <button class="fz" data-g="0" style="--r:-7deg" aria-label="Abrir el fanzine Nº1" data-ta="aria-label:o1"><span class="fl" style="--d:0s"><span class="gs"></span><span class="gz"><small class="clg"><svg aria-hidden="true"><use href="#pcm"/></svg><span>Página<i class="z">Zero</i></span></small><b>Nº1</b><em>De la idea a la página</em></span></span></button>
+      <button class="fz" data-g="1" style="--r:3deg" aria-label="Abrir el fanzine Nº2" data-ta="aria-label:o2"><span class="fl" style="--d:-2.3s"><span class="gs"></span><span class="gz"><small class="clg"><svg aria-hidden="true"><use href="#pcm"/></svg><span>Página<i class="z">Zero</i></span></small><b>Nº2</b><em>Cámara y composición</em></span></span></button>
+      <button class="fz" data-g="2" style="--r:10deg" aria-label="Abrir el fanzine Nº3" data-ta="aria-label:o3"><span class="fl" style="--d:-4.6s"><span class="gs"></span><span class="gz"><small class="clg"><svg aria-hidden="true"><use href="#pcm"/></svg><span>Página<i class="z">Zero</i></span></small><b>Nº3</b><em>Ritmo y formato</em></span></span></button>
+    </div>
+      <p class="tip" data-t="tip">Toca un fanzine para abrirlo · arrastra fuera para girar</p>
+    </div>
+  </div>
+</section>
+
+<!-- En pantalla: baraja de pantallas -->
+<style>
+.dig{background:light-dark(var(--night),#1a2240);background-image:radial-gradient(90% 70% at 85% 10%,light-dark(rgba(246,165,59,.08),rgba(246,165,59,.14)),transparent 60%);color:#eceae4;overflow:hidden}
+.dig h2{color:#f2f1ee}.dig .side{color:var(--y)}
+.dig .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:clamp(32px,5vw,80px);align-items:center}
+.dig .lead{color:#b4b8c6;font-size:19px}
+.dig .note{color:#8f94a6;font-size:15px}
+.feat{list-style:none;margin:26px 0 0;padding:0}
+.feat li{padding:16px 0;border-top:1px solid #262c44}
+.feat b{display:block;font-size:19px;font-weight:600;color:#f2f1ee;margin-bottom:2px;letter-spacing:-.01em}
+.feat span{color:#b4b8c6;font-size:16px}
+.sdeck{position:relative;aspect-ratio:16/11.4;margin-top:4%}
+.scard{position:absolute;inset:0 6% 6% 0;border:0;padding:0;background:#1a1d26;border-radius:14px;overflow:hidden;text-align:left;box-shadow:0 30px 70px -24px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.07);transition:transform .75s cubic-bezier(.2,.75,.2,1),opacity .4s,filter .5s;transform-origin:50% 100%}
+.scard .bar{display:flex;align-items:center;gap:7px;height:30px;padding:0 12px;background:#232733}
+.scard .bar i{width:9px;height:9px;border-radius:50%;background:#4a4f5e}
+.scard .bar span{margin-left:12px;font-size:12px;color:#9aa0b0;background:#1a1d26;border-radius:6px;padding:2px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scard img{width:100%;height:calc(100% - 30px);object-fit:cover;object-position:50% 0}
+.scard:not(.top){filter:brightness(.55)}
+.scard.fly{transform:translate(-55%,8%) rotate(-12deg)!important;opacity:0}
+.sui{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:22px;flex-wrap:wrap}
+.sui p{margin:0;color:#b4b8c6;font-size:16px;flex:1 1 260px}
+.sui p b{color:#f2f1ee;font-weight:600}
+.nxt{min-height:48px;padding:0 20px;border-radius:999px;border:1px solid #3a4160;background:transparent;color:#f2f1ee;font-weight:600;font-size:15px}
+.nxt:hover{background:#1d2440}
+.pips{display:flex;gap:6px}
+.pips i{width:22px;height:4px;border-radius:4px;background:#3a4160;transition:background .3s}
+.pips i.on{background:var(--y)}
+@media(max-width:900px){.dig .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="dig band" id="pantalla">
+  <div class="in wrap">
+    <div>
+      <p class="side" data-t="dSide">El curso</p>
+      <h2 data-t="dH">Empieza en pantalla, termina en papel.</h2>
+      <p class="lead" data-t="dLead">Detrás de cada fanzine hay un curso online gratuito, Narrativa de cómic. Los fanzines son el resumen para llevar; el curso, el taller completo. Se recorre sobre un mapa, como un juego, y cada capítulo deja algo hecho para tu cómic.</p>
+      <p class="note" data-en-only>The course is written in Spanish.</p>
+      <ul class="feat">
+        <li><b data-t="d1h">Ocho talleres en un mapa</b><span data-t="d1p">Uno principal para hacer tu primer cómic y siete para pulirlo, ampliarlo y publicarlo.</span></li>
+        <li><b data-t="d2h">Teoría con ejemplo</b><span data-t="d2p">Cada capítulo la aplica primero a una historia de ejemplo y después a la tuya.</span></li>
+        <li><b data-t="d3h">Sin cuentas ni registro</b><span data-t="d3p">Tus apuntes se guardan en tu dispositivo, y te los puedes llevar a otro.</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="sdeck" id="sdeck">
+        <button class="scard"><span class="bar"><i></i><i></i><i></i><span>Narrativa de cómic</span></span><img src="img/comic-portada.webp" alt="Portada del curso: el título sobre una torre encendida junto a un puente nevado"></button>
+        <button class="scard"><span class="bar"><i></i><i></i><i></i><span>Tu primera grapa</span></span><img src="img/comic-taller.webp" alt="Inicio del taller Tu primera grapa, con sus capítulos"></button>
+        <button class="scard"><span class="bar"><i></i><i></i><i></i><span>Mapa del curso</span></span><img src="img/comic-mapa.webp" alt="El mapa del curso, con el camino principal hasta la torre"></button>
+        <button class="scard"><span class="bar"><i></i><i></i><i></i><span>Ordena el baúl</span></span><img src="img/comic-baul.webp" alt="Inicio del taller Ordena el baúl, con un baúl del que salen ideas"></button>
+      </div>
+      <div class="sui"><p id="scap" aria-live="polite"></p><span class="pips" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span><button class="nxt" id="snext" data-t="next">Siguiente pantalla</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- Arte de Kerath -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ksky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset=".65" stop-color="#1d2440"/><stop offset="1" stop-color="#3a3350"/></linearGradient>
+    <radialGradient id="kglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F2C94C" stop-opacity=".55"/><stop offset="1" stop-color="#F2C94C" stop-opacity="0"/></radialGradient>
+    <symbol id="kart" viewBox="0 0 105 148" preserveAspectRatio="xMidYMid slice">
+      <rect width="105" height="148" fill="url(#ksky)"/>
+      <g fill="#fff" opacity=".7"><circle cx="12" cy="14" r=".6"/><circle cx="30" cy="30" r=".5"/><circle cx="88" cy="12" r=".7"/><circle cx="96" cy="40" r=".5"/><circle cx="18" cy="52" r=".5"/><circle cx="70" cy="26" r=".5"/></g>
+      <path d="M0 86l18-14l14 8l20-20l20 16l16-10l17 12v70H0z" fill="#2b3150"/>
+      <path d="M0 100l24-10l20 6l24-14l20 10l17-6v62H0z" fill="#1a1f35"/>
+      <circle cx="60" cy="40" r="26" fill="url(#kglow)"/>
+      <path d="M53 52h14l3 66h-20z" fill="#0a0d18"/><path d="M50 47h20v6h-20z" fill="#0a0d18"/><path d="M50 47v-3h3v3M55 47v-3h3v3M62 47v-3h3v3M67 47v-3h3v3" fill="#0a0d18"/>
+      <path d="M60 24q7 9 3 16q-1 4-3 5q-2-1-3-5q-4-7 3-16z" fill="#E8735A"/><path d="M60 32q3 5 1 9q-.6 2-1 2.4q-.4-.4-1-2.4q-2-4 1-9z" fill="#F2C94C"/>
+      <path d="M0 92q30-10 52-6" stroke="#0a0d18" stroke-width="3" fill="none"/><path d="M0 88q30-10 52-6" stroke="#0a0d18" stroke-width=".8" fill="none"/>
+      <g fill="#F2C94C"><circle cx="78" cy="96" r=".9"/><circle cx="83" cy="98" r=".9"/><circle cx="87" cy="95" r=".9"/><circle cx="92" cy="99" r=".9"/><circle cx="97" cy="97" r=".9"/><circle cx="81" cy="101" r=".9"/><circle cx="90" cy="102" r=".9"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Kerath: la tercera parte -->
+<style>
+.ker .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,96px);align-items:center}
+.ker .side{color:light-dark(#c0532f,var(--c))}
+.ker .lead{font-size:clamp(19px,1.6vw,21px);line-height:1.55}
+.kcol{display:flex;flex-direction:column;align-items:center;gap:30px}
+.kspace{width:100%;display:grid;place-items:center;padding:30px 0;perspective:1400px}
+.kspace .scn{position:relative;inset:auto;display:grid;place-items:center}
+.kb{pointer-events:auto;width:min(300px,62vw);border:0;padding:0;background:none;display:block}
+.kb .gz{padding:0;color:#f2f1ee;background:#141a2e;overflow:hidden;transform:rotate(-3deg);transition:transform .5s cubic-bezier(.2,.75,.2,1)}
+.kb:hover .gz{transform:rotate(-3deg) translateY(-8px) scale(1.03)}
+.kb .gz::before{display:none}
+.kb .gz svg{position:absolute;inset:0;width:100%;height:100%}
+.kb .gz .kt{position:relative;margin-top:auto;padding:0 8cqw 8cqw}
+.kb .kt small{font-size:5cqw}
+.kb .kt strong{font-size:14cqw}
+.kopen{min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);font-weight:600;font-size:15px}
+.steps{list-style:none;margin:26px 0 0;padding:0}
+.steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--rule);font-size:17px}
+.steps li span{font-weight:700;font-stretch:80%;color:var(--soft)}
+@media(max-width:900px){.ker .in{grid-template-columns:minmax(0,1fr)}.ker .txt{order:-1}}
+</style>
+<section class="ker band" id="kerath">
+  <div class="in">
+    <div class="kcol">
+      <div class="kspace space" id="kspace"><div class="scn" id="kscn"><button class="kb" id="kb" aria-label="Abrir La llama de Kerath" data-ta="aria-label:kbA"><span class="fl" style="--d:-1.5s;position:relative;display:block"><span class="gs"></span><span class="gz"><svg viewBox="0 0 105 148" aria-hidden="true"><use href="#kart"/></svg><span class="kt"><small data-t="kSmall">Un cómic de ocho páginas</small><strong>La llama de Kerath</strong></span></span></span></button></div></div>
+      <button class="kopen" id="kopen" data-t="kOpen">Leer de qué va</button>
+    </div>
+    <div class="txt">
+      <p class="side" data-t="kSide">La prueba</p>
+      <h2 data-t="kH">La llama de Kerath: el ejemplo, terminado.</h2>
+      <p class="lead" data-t="kLead">Es la historia que acompaña a cada fanzine y a cada capítulo del curso. Terminada e impresa como cómic de ocho páginas, demuestra que el método funciona.</p>
+      <ol class="steps">
+        <li><span>1</span><em style="font-style:normal" data-t="k1">En papel, todos los fanzines usan Kerath como ejemplo.</em></li>
+        <li><span>2</span><em style="font-style:normal" data-t="k2">En pantalla, cada capítulo del curso aplica la teoría primero a Kerath.</em></li>
+        <li><span>3</span><em style="font-style:normal" data-t="k3">El resultado es este cómic: ocho páginas, de la idea a la grapa.</em></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- Visor compartido: cuadernillo de varias páginas -->
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Cuadernillo abierto">
+  <div class="slot" id="vslot" style="--tc:#F2C94C">
+    <span class="bk">
+      <span class="pg" id="rpg"></span>
+      <span class="lpg" id="lpg"></span>
+      <span class="leaf" id="leaf"><span class="lf" id="lf"></span><span class="lb" id="lb"></span></span>
+      <span class="cv">
+        <span class="f"><svg class="art" viewBox="0 0 105 148" aria-hidden="true"><use href="#kart"/></svg><small class="clg"><svg aria-hidden="true"><use href="#pcm"/></svg><span>Página<i class="z">Zero</i></span></small><b id="vn">Nº1</b><em id="vt"></em><span class="kt"><small id="vks">Un cómic de ocho páginas</small><strong>La llama de Kerath</strong></span></span>
+        <span class="b"><b id="vn2">Nº1</b><span class="t" id="vt2"></span><span class="spec" id="vspec"></span><span class="own"><span id="vown"></span><i></i></span></span>
+      </span>
+    </span>
+  </div>
+  <div class="vnav"><button id="vprev" aria-label="Página anterior" data-ta="aria-label:prevA">‹</button><span id="vcount" aria-live="polite">1 / 3</span><button id="vnext" aria-label="Página siguiente" data-ta="aria-label:nextA">›</button></div>
+  <button class="xbtn" id="vx" aria-label="Cerrar" data-ta="aria-label:close">×</button>
+  <p class="ovtip" data-t="ovtip">Toca fuera para cerrar</p>
+</div>
+
+<!-- Precio -->
+<style>
+.price{background:var(--stage)}
+.price .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.price .head p{margin:0;color:var(--soft);font-size:19px}
+.rows{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,2fr) auto;gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rule)}
+.row h3{font-size:22px;margin:0}
+.row p{margin:0;color:var(--soft);font-size:17px}
+.row b{font-size:clamp(24px,2.6vw,34px);font-weight:600;font-stretch:80%;letter-spacing:-.02em;text-align:right}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:10px;vertical-align:middle}
+.grp{font-size:14px;font-weight:600;color:var(--soft);padding:26px 0 0}
+@media(max-width:700px){.price .head{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) auto}.row p{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="price band" id="precio">
+  <div class="in">
+    <div class="head"><h2 data-t="pH">Lo que cuesta.</h2><p data-t="pP">Todo lo que hay que saber es gratis. Los fanzines cuestan lo que cuesta imprimirlos, y lo recaudado paga la siguiente tirada.</p></div>
+    <div class="rows">
+      <div class="grp" data-t="gP">En papel</div>
+      <div class="row"><h3><span class="dot" style="background:var(--y)"></span><span data-t="r3h">Un fanzine</span></h3><p data-t="r3p">Cualquier número de la colección, A6, dieciséis páginas.</p><b data-t="p2">2 €</b></div>
+      <div class="row"><h3><span class="dot" style="background:var(--c)"></span><span data-t="r4h">Ciclo completo</span></h3><p data-t="r4p">Los tres números de un ciclo, con el pliego «Léeme primero».</p><b data-t="p5">5 €</b></div>
+      <div class="row"><h3><span class="dot" style="background:#141a2e;box-shadow:0 0 0 1px var(--rule)"></span><span data-t="r5h">La llama de Kerath</span></h3><p data-t="r5p">El cómic de ejemplo, ocho páginas.</p><b data-t="soon">Próximamente</b></div>
+      <div class="grp" data-t="gO">Online</div>
+      <div class="row"><h3 data-t="r1h">Curso online</h3><p data-t="r1p">Ocho talleres, ejercicios, ejemplos y biblioteca de referencias.</p><b data-t="free">Gratis</b></div>
+      <div class="row"><h3 data-t="r2h">Plantillas</h3><p data-t="r2p">Plantilla de fanzine, hoja de miniaturas y fichas para imprimir.</p><b data-t="free">Gratis</b></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{border-top:1px solid var(--rule)}
+.foot .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:26px max(5vw,20px);font-size:15px;color:var(--soft)}
+</style>
+<footer class="foot"><div class="in"><span class="lg" style="font-size:16px"><svg aria-hidden="true"><use href="#pcm"/></svg><span data-brand>Página<i class="z">Zero</i></span></span><span data-t="foot">Un proyecto autoeditado de Asís Martín-Oar, Onda (Castellón).</span><a href="https://asismartinoar.com">asismartinoar.com</a></div></footer>
+
+<script>
+{
+  const root=document.documentElement,$=id=>document.getElementById(id);
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+
+  /* Textos en inglés; el español está en el HTML */
+  const EN={brandA:'PageZero',n0:'Home',n1:'Course',n2:'Zines',gP:'On paper',gO:'Online',n4:'Price',h1a:'Everything your comic needs',h1b:'before you draw it.',k1b:'A6 zines · €2',k1s:'Sixteen pages in comic form, to keep beside you while you draw.',k2b:'Online course · free',k2s:'Eight workshops on a map, no sign-up.',k3b:'A real example',k3s:'La llama de Kerath, made into a comic by following the method.',
+    lede:'€2 pocket zines and a free online course to learn story, composition and rhythm. It’s not a drawing course: it’s everything else.',
+    w1:'It’s not a drawing course.',w2:'It’s what happens before you draw.',
+    why:'When you start making comics, your head is a jumble: a huge world, too many characters, and a story that doesn’t quite work or needs more pages than you can draw. In the end, it stays in the drawer. PageZero fills that gap: it helps you give shape and structure to what you already have, so you can get to work without the uncertainty. Free, and made with the care of a paid course.',
+    x1h:'It doesn’t teach you to draw',x1p:'It assumes you already draw, however you draw, and takes care of everything that comes before the pencil.',
+    x2h:'Nor is it a screenwriting manual',x2p:'No theory for theory’s sake: just enough to decide at each step and keep going.',
+    x3h:'It’s structure to get started',x3p:'Organise your world, trim the story until it fits, and walk away with a page plan ready to draw.',
+    b1:'Enter the course',b2:'See the zines',sceneA:'A tablet with the course open and the three PageZero zines floating beside it',
+    st:'A free service, made with the care of a paid one. Because learning to tell stories in panels shouldn’t depend on what you can pay.',
+    f1h:'Free and open',f1p:'The course, templates and exercises are online, with no sign-up, for anyone.',
+    f2h:'Made to be finished',f2p:'Short stories, clear decisions and one concrete goal: eight pages that end up stapled.',
+    f3h:'Three parts, one path',f3p:'You learn on screen, carry the essentials in your pocket, and the example comic proves it works.',
+    dSide:'The course',dH:'Start on screen, finish on paper.',dLead:'Behind every zine there’s a free online course, Narrativa de cómic. The zines are the summary to carry; the course is the full workshop. You move through it on a map, like a game, and every chapter leaves something done for your comic.',
+    d1h:'Eight workshops on a map',d1p:'One main workshop to make your first comic, and seven to polish, expand and publish it.',
+    d2h:'Theory with an example',d2p:'Each chapter applies it first to an example story, then to yours.',
+    d3h:'No accounts, no sign-up',d3p:'Your notes are saved on your device, and you can take them to another one.',
+    next:'Next screen',aSide:'The zines',aH:'Zines that teach you to make comics.',
+    aP:'A collection of sixteen-page A6 zines, €2 each. Every issue solves one specific problem, in comic form. The first cycle, Getting started, is three issues to go from idea to page; the Growing and Going out into the world cycles are on their way. Tap one to open it.',
+    o1:'Open zine Nº1',o2:'Open zine Nº2',o3:'Open zine Nº3',tip:'Tap a zine to open it · drag outside to turn',
+    kSmall:'An eight-page comic',kOpen:'Read what it’s about',kbA:'Open La llama de Kerath',kSide:'The proof',kH:'La llama de Kerath: the example, finished.',
+    kLead:'It’s the story behind every zine and every chapter of the course. Finished and printed as an eight-page comic, it proves the method works.',
+    k1:'On paper, every zine uses Kerath as its example.',k2:'On screen, every chapter of the course applies the theory to Kerath first.',k3:'The result is this comic: eight pages, from idea to staple.',
+    close:'Close',prevA:'Previous page',nextA:'Next page',ovtip:'Tap outside to close',pH:'What it costs.',
+    pP:'Everything you need to know is free. The zines cost what it costs to print them, and what they raise pays for the next print run.',
+    r1h:'Online course',r1p:'Eight workshops, exercises, examples and a reference library.',free:'Free',
+    r2h:'Templates',r2p:'Zine template, thumbnail sheet and worksheets to print.',
+    r3h:'One zine',r3p:'Any issue in the collection, A6, sixteen pages.',p2:'€2',
+    r4h:'Full cycle',r4p:'The three issues of a cycle, with the “Read me first” insert.',p5:'€5',
+    r5h:'La llama de Kerath',r5p:'The example comic, eight pages.',soon:'Coming soon',
+    cH:'From the first idea to the staple.',cP:'The course is free and open to anyone. The guides and La llama de Kerath arrive on paper in 2027.',
+    t1h:'The course',t1p:'Online, on a map, no sign-up.',t2h:'The guides',t2p:'Three A6 zines for your pocket.',t2e:'€2 · €5 for all three',t3p:'The course’s example, made into a comic.',t3e:'Spring 2027',
+    foot:'A self-published project by Asís Martín-Oar, Onda (Castellón), Spain.'};
+  let lang='es';
+  const tEls=[...document.querySelectorAll('[data-t]')],aEls=[...document.querySelectorAll('[data-ta]')];
+  tEls.forEach(e=>e.dataset.es=e.textContent);
+  aEls.forEach(e=>{const [a]=e.dataset.ta.split(':');e.dataset.esa=e.getAttribute(a)||''});
+  const setLang=l=>{
+    lang=l;root.lang=l;
+    tEls.forEach(e=>{e.textContent=l==='en'&&EN[e.dataset.t]?EN[e.dataset.t]:e.dataset.es});
+    document.querySelectorAll('[data-brand]').forEach(e=>{e.firstChild.textContent=l==='en'?'Page':'Página'});
+    aEls.forEach(e=>{const [a,k]=e.dataset.ta.split(':');e.setAttribute(a,l==='en'&&EN[k]?EN[k]:e.dataset.esa)});
+    $('lang').textContent=l==='en'?'ES':'EN';$('lang').setAttribute('aria-label',l==='en'?'Cambiar a español':'Switch to English');
+    store.set('gb-lang',l);slay();setTheme(curTheme(),false);
+    if(cur!==null)fill(cur);
+  };
+
+  /* Tema */
+  const sun='M12 4V2M12 22v-2M4 12H2M22 12h-2M5.6 5.6 4.2 4.2M19.8 19.8l-1.4-1.4M5.6 18.4l-1.4 1.4M19.8 4.2l-1.4 1.4M12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10z',moon='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z';
+  const curTheme=()=>root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+  const setTheme=(t,save=true)=>{root.dataset.theme=t;$('ticon').setAttribute('d',t==='dark'?sun:moon);
+    $('theme').setAttribute('aria-label',t==='dark'?(lang==='en'?'Switch to light mode':'Cambiar a modo claro'):(lang==='en'?'Switch to dark mode':'Cambiar a modo oscuro'));if(save)store.set('gb-theme',t)};
+  $('theme').addEventListener('click',()=>setTheme(curTheme()==='dark'?'light':'dark'));
+  $('lang').addEventListener('click',()=>setLang(lang==='es'?'en':'es'));
+
+  /* Navegación por secciones */
+  const nav=$('nav'),chips=[...document.querySelectorAll('#chips a')],secs=chips.map(a=>$(a.dataset.go));
+  const go=id=>{const el=$(id);if(!el)return;const y=id==='top'?0:el.getBoundingClientRect().top+scrollY-nav.offsetHeight+1;scrollTo({top:y,behavior:still?'auto':'smooth'})};
+  document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(a.dataset.go)}));
+  let lastOn=-1;
+  const mark=()=>{const y=nav.offsetHeight+140;let c=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<=y)c=i});
+    if(c!==lastOn){lastOn=c;chips.forEach((a,i)=>a.classList.toggle('on',i===c));const a=chips[c],box=$('chips');box.scrollTo({left:a.offsetLeft-box.clientWidth/2+a.clientWidth/2,behavior:still?'auto':'smooth'})}};
+  addEventListener('scroll',mark,{passive:true});
+
+  /* Girar el espacio al arrastrar fuera del contenido */
+  const spin=(area,sc,kx=.28,ky=.18)=>{
+    let on=false,x0=0,y0=0,touch=false;
+    const clamp=(v,m)=>Math.max(-m,Math.min(m,v));
+    area.addEventListener('pointerdown',e=>{if(e.target.closest('button,a'))return;e.preventDefault();on=true;touch=e.pointerType!=='mouse';x0=e.clientX;y0=e.clientY;sc.classList.add('drag');area.setPointerCapture(e.pointerId)});
+    area.addEventListener('pointermove',e=>{if(!on)return;const dx=e.clientX-x0,dy=e.clientY-y0;
+      sc.style.setProperty('--ry',clamp(dx*kx,30).toFixed(1)+'deg');sc.style.setProperty('--rx',(touch?0:clamp(-dy*ky,16)).toFixed(1)+'deg')});
+    const end=()=>{if(!on)return;on=false;sc.classList.remove('drag');sc.style.setProperty('--ry','0deg');sc.style.setProperty('--rx','0deg')};
+    area.addEventListener('pointerup',end);area.addEventListener('pointercancel',end);area.addEventListener('lostpointercapture',end);
+  };
+  if(!still){spin($('stage'),$('scene'));spin($('fspace'),$('fscn'));spin($('kspace'),$('kscn'),.4,.25)}
+
+  /* Inclinación de la escena */
+  const stage=$('stage'),scene=$('scene');
+  if(!still&&matchMedia('(pointer:fine)').matches){
+    stage.addEventListener('pointermove',e=>{if(scene.classList.contains('drag'))return;const r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;scene.style.setProperty('--ry',(x*6).toFixed(2)+'deg');scene.style.setProperty('--rx',(-y*4).toFixed(2)+'deg')});
+    stage.addEventListener('pointerleave',()=>{scene.style.setProperty('--ry','0deg');scene.style.setProperty('--rx','0deg')});
+  }
+
+  /* Baraja de pantallas */
+  const SC=[{es:['La portada','una sola puerta de entrada, y el mapa siempre a un toque.'],en:['The cover','a single way in, with the map always one tap away.']},
+    {es:['Tu primera grapa','seis capítulos para hacer un cómic de ocho páginas, de la idea a la grapa.'],en:['Tu primera grapa','six chapters to make an eight-page comic, from idea to staple.']},
+    {es:['El mapa','cada taller es un lugar de Kerath, y el camino se ilumina a medida que avanzas.'],en:['The map','each workshop is a place in Kerath, and the path lights up as you progress.']},
+    {es:['Ordena el baúl','qué hacer con todas las ideas que no cupieron en tu primer cómic.'],en:['Ordena el baúl','what to do with all the ideas that didn’t fit in your first comic.']}];
+  const sc=[...document.querySelectorAll('#sdeck .scard')],scap=$('scap'),pips=[...document.querySelectorAll('.pips i')];
+  let so=sc.map((_,k)=>k),busy=false;
+  const sfan=[[0,0,0,1],[3,-4,2.5,.96],[6,-8,5,.92],[9,-12,7.5,.88]];
+  function slay(){
+    so.forEach((c,pos)=>{const el=sc[c],[x,y,r,k]=sfan[pos];el.style.transform=`translate(${x}%,${y}%) rotate(${r}deg) scale(${k})`;el.style.zIndex=10-pos;el.classList.toggle('top',pos===0);el.tabIndex=pos?-1:0});
+    const [t,c]=SC[so[0]][lang];scap.textContent='';const b=document.createElement('b');b.textContent=t+':';scap.append(b,' '+c);
+    pips.forEach((p,k)=>p.classList.toggle('on',k===so[0]));
+  }
+  const snext=()=>{if(busy)return;busy=true;const top=sc[so[0]];
+    if(still){so=[...so.slice(1),so[0]];slay();busy=false;return}
+    top.classList.add('fly');setTimeout(()=>{so=[...so.slice(1),so[0]];top.classList.remove('fly');slay();busy=false},380)};
+  sc.forEach(el=>el.addEventListener('click',snext));$('snext').addEventListener('click',snext);
+
+  /* Visor de cuadernillos: varias páginas */
+  const V=[
+    {n:'Nº1',c:'#F2C94C',
+     es:{t:'De la idea a la página',p:[
+      ['Para qué sirve','Demasiadas ideas, ningún cómic terminado','Este fanzine te ayuda a quedarte con una sola historia y a convertirla en un plan de ocho páginas que sí puedes dibujar. Es el primer número de la colección y el paso que más cuesta dar solo.'],
+      ['Qué trabajas','De la idea al mapa','Criba tu baúl hasta quedarte con una historia que quepa en ocho páginas. Resúmela en una frase: quién es, qué quiere, qué se lo impide y qué se juega. Después repártela página a página y decide dónde va el giro.'],
+      ['Con qué te quedas','Listo para el lápiz','La semilla de tu historia, el mapa de ocho páginas, ocho miniaturas y la primera página pensada. Todo con el mismo ejemplo de principio a fin: La llama de Kerath.']]},
+     en:{t:'From idea to page',p:[
+      ['What it’s for','Too many ideas, no finished comic','This zine helps you settle on a single story and turn it into an eight-page plan you can actually draw. It’s the first step of the collection, and the hardest one to take alone.'],
+      ['What you work on','From idea to map','Sift through your trunk until you keep one story that fits in eight pages. Sum it up in a sentence: who they are, what they want, what stops them and what’s at stake. Then spread it page by page and decide where the twist goes.'],
+      ['What you walk away with','Ready for the pencil','Your story’s seed, the eight-page map, eight thumbnails and the first page planned. All with the same example from start to finish: La llama de Kerath.']]}},
+    {n:'Nº2',c:'#E8735A',
+     es:{t:'Cámara y composición',p:[
+      ['Para qué sirve','Sabes qué pasa, pero no cómo enseñarlo','Este fanzine te ayuda a decidir desde dónde se mira cada viñeta y qué tiene que ver el lector en cada momento, para que tus páginas se entiendan sin tener que explicarlas.'],
+      ['Qué trabajas','La cámara y la página','Planos, ángulos y escala, y la pregunta que responde cada uno. La línea invisible para que nadie se pierda, y los tercios y el vacío para guiar el ojo por la página.'],
+      ['Con qué te quedas','Páginas con intención','Una misma página planteada con dos cámaras distintas y el criterio para elegir entre ellas. Sabrás cambiar de plano cuando la escena lo pide, no por costumbre.']]},
+     en:{t:'Camera and composition',p:[
+      ['What it’s for','You know what happens, not how to show it','This zine helps you decide where each panel is seen from and what the reader needs to see at each moment, so your pages make sense without explaining them.'],
+      ['What you work on','The camera and the page','Shots, angles and scale, and the question each one answers. The invisible line so nobody gets lost, and thirds and empty space to guide the eye across the page.'],
+      ['What you walk away with','Pages with intent','The same page planned with two different cameras and the judgement to choose between them. You’ll change shots when the scene calls for it, not out of habit.']]}},
+    {n:'Nº3',c:'#6FA8DC',
+     es:{t:'Ritmo y formato',p:[
+      ['Para qué sirve','La historia está, pero no respira','Este fanzine va del tiempo en el cómic: cómo hacer que una escena corra o se detenga, y cómo convertir tus páginas en un fanzine de verdad.'],
+      ['Qué trabajas','Ritmo y formato','Más viñetas, más tiempo. Las pausas, la página completa, el pliegue y el texto como parte del ritmo. Y cómo se ordenan dieciséis páginas en un pliego para imprimir.'],
+      ['Con qué te quedas','Tu fanzine, en casa','La partitura de tu cómic y todo lo necesario para imprimirlo, plegarlo y graparlo tú mismo. Cierra el primer ciclo: ¿y ahora? Tu propio fanzine.']]},
+     en:{t:'Rhythm and format',p:[
+      ['What it’s for','The story is there, but it doesn’t breathe','This zine is about time in comics: how to make a scene rush or stand still, and how to turn your pages into a real zine.'],
+      ['What you work on','Rhythm and format','More panels, more time. Pauses, the full page, the fold and text as part of the rhythm. And how sixteen pages are arranged on a sheet for printing.'],
+      ['What you walk away with','Your zine, at home','Your comic’s score and everything you need to print, fold and staple it yourself. It closes the first cycle: what now? Your own zine.']]}},
+    {n:'Kerath',c:'#141a2e',k:1,
+     es:{t:'Una noche, un puente y una decisión',p:[
+      ['La historia','El paso de Kerath','Desde hace mil años, una orden de guardianes mantiene encendida la llama del paso, junto al único puente que cruza las montañas. Edra es la última que queda. La noche en que llega la horda de Ceniza, aparece Tam, un desertor: detrás de él vienen trescientos refugiados.'],
+      ['La decisión','El juramento o la gente','Para salvarlos, Edra tendrá que elegir entre el juramento de toda una vida y la gente a la que ese juramento debía proteger. Una noche, un puente y una decisión, contados en ocho páginas.'],
+      ['Por qué existe','El ejemplo, terminado','Cada capítulo del curso y cada fanzine aplica la teoría primero a Kerath. Este cómic es el resultado de seguir el camino entero, de la idea a la grapa.']]},
+     en:{t:'One night, one bridge, one decision',p:[
+      ['The story','The Kerath pass','For a thousand years, an order of guardians has kept the flame of the pass burning, beside the only bridge across the mountains. Edra is the last one left. On the night the Ash horde arrives, Tam, a deserter, appears: three hundred refugees are coming behind him.'],
+      ['The decision','The oath or the people','To save them, Edra will have to choose between the oath of a lifetime and the people that oath was meant to protect. One night, one bridge and one decision, told in eight pages.'],
+      ['Why it exists','The example, finished','Every chapter of the course and every zine applies the theory to Kerath first. This comic is what you get by following the whole path, from idea to staple.']]}}
+  ];
+  const L={es:{spec:'A6 · 16 páginas · formato cómic',kspec:'Ocho páginas · primavera de 2027',own:'Este cuaderno es de',kown:'Hecho con Narrativa de cómic, capítulo a capítulo.',ks:'Un cómic de ocho páginas'},
+           en:{spec:'A6 · 16 pages · comic format',kspec:'Eight pages · spring 2027',own:'This notebook belongs to',kown:'Made with Narrativa de cómic, chapter by chapter.',ks:'An eight-page comic'}};
+  const ov=$('ov'),vs=$('vslot'),fz=[...document.querySelectorAll('.fz')],rpg=$('rpg'),lpg=$('lpg'),leaf=$('leaf');
+  let cur=null,last=null,tm=0,sp=0,busy2=false;
+  const mk=(i,side)=>{ /* página i como nodo */
+    const d=V[cur],x=d[lang],w=L[lang],pd=x.p[i],el=document.createElement('span');el.className='pin '+side;
+    if(!pd)return el;
+    const k=document.createElement('span');k.className='k';k.textContent=pd[0];
+    const h=document.createElement('h3');h.textContent=pd[1];
+    const t=document.createElement('p');t.textContent=pd[2];
+    el.append(k,h,t);
+    if(i===x.p.length-1){const sp2=document.createElement('span');sp2.className='spec';sp2.textContent=d.k?w.kspec:w.spec;el.append(sp2)}
+    const f=document.createElement('span');f.className='fol';f.textContent=i+1;el.append(f);
+    return el;
+  };
+  const one=()=>innerWidth<=620; /* en móvil, una página cada vez */
+  const nsp=()=>{const n=V[cur][lang].p.length;return one()?n:1+Math.ceil((n-1)/2)};
+  const R=s=>mk(one()?s:2*s,'r'),Lp=s=>mk(one()?-1:2*s-1,'l');
+  const put=(box,node)=>{box.textContent='';box.append(node);fit(node)};
+  const fit=n=>{requestAnimationFrame(()=>{let f=parseFloat(getComputedStyle(n.querySelector('p')||n).fontSize),g=0;
+    while(n.scrollHeight>n.clientHeight+1&&g++<12){f*=.94;n.querySelectorAll('p,h3').forEach(e=>e.style.fontSize=(e.tagName==='H3'?f*1.5:f)+'px')}})};
+  const count=()=>{$('vcount').textContent=(sp+1)+' / '+nsp();$('vprev').disabled=sp===0;$('vnext').disabled=sp>=nsp()-1};
+  const size=()=>{const W=innerWidth,H=innerHeight,m=W<=620;const pw=Math.max(150,Math.min(m?W*.86:Math.min(430,W*.44),(H-(m?230:200))*105/148));ov.style.setProperty('--pw',pw+'px')};
+  addEventListener('resize',()=>{if(ov.classList.contains('show'))size()});
+  function fill(i){
+    cur=i;const d=V[i],x=d[lang],w=L[lang];
+    vs.style.setProperty('--tc',d.c);vs.classList.toggle('kz',!!d.k);
+    $('vn').textContent=d.n;$('vn2').textContent=d.k?'Kerath':d.n;$('vt').textContent=x.t;$('vt2').textContent=x.t;
+    $('vspec').textContent=d.k?w.kspec:w.spec;$('vown').textContent=d.k?w.kown:w.own;$('vks').textContent=w.ks;
+    put(rpg,R(sp));if(sp>0){put(lpg,Lp(sp));lpg.classList.add('on');vs.classList.add('deep')}else{lpg.classList.remove('on');vs.classList.remove('deep')}count();
+  }
+  const turn=dir=>{
+    if(busy2||!vs.classList.contains('open'))return;const to=sp+dir;if(to<0||to>=nsp())return;busy2=true;
+    const lf=$('lf'),lb=$('lb'),T=still?0:1000;
+    leaf.classList.remove('anim');
+    if(dir>0){put(lf,R(sp));put(lb,Lp(to));leaf.style.transform='translateZ(3px) rotateY(0deg)';leaf.classList.add('on');put(rpg,R(to));
+      void leaf.offsetWidth;leaf.classList.add('anim');leaf.style.transform='translateZ(3px) rotateY(-180deg)';
+      setTimeout(()=>{put(lpg,Lp(to));lpg.classList.add('on');vs.classList.add('deep');leaf.classList.remove('on','anim');sp=to;count();busy2=false},T)}
+    else{put(lf,R(to));put(lb,Lp(sp));leaf.style.transform='translateZ(3px) rotateY(-180deg)';leaf.classList.add('on');
+      if(to===0){vs.classList.remove('deep');lpg.classList.remove('on')}else put(lpg,Lp(to));
+      void leaf.offsetWidth;leaf.classList.add('anim');leaf.style.transform='translateZ(3px) rotateY(0deg)';
+      setTimeout(()=>{put(rpg,R(to));leaf.classList.remove('on','anim');sp=to;count();busy2=false},T)}
+  };
+  const openV=(i,btn)=>{
+    clearTimeout(tm);last=btn;sp=0;size();fill(i);vs.classList.remove('open');ov.classList.remove('ready');
+    fz.forEach(f=>f.classList.toggle('gone',f!==btn&&i<3));
+    ov.classList.add('show');document.body.classList.add('vopen');document.body.style.overflow='hidden';
+    tm=setTimeout(()=>{vs.classList.add('open');ov.classList.add('ready')},still?0:850);
+    $('vx').focus({preventScroll:true});
+  };
+  const closeV=()=>{
+    if(!ov.classList.contains('show'))return;clearTimeout(tm);
+    lpg.classList.remove('on');leaf.classList.remove('on');vs.classList.remove('deep');ov.classList.remove('ready');
+    const wasOpen=vs.classList.contains('open');vs.classList.remove('open');
+    tm=setTimeout(()=>{ov.classList.remove('show');document.body.classList.remove('vopen');document.body.style.overflow='';fz.forEach(f=>f.classList.remove('gone'));cur=null;sp=0;busy2=false;last&&last.focus({preventScroll:true})},still||!wasOpen?0:900);
+  };
+  fz.forEach(b=>b.addEventListener('click',()=>openV(+b.dataset.g,b)));
+  $('kb').addEventListener('click',()=>openV(3,$('kb')));$('kopen').addEventListener('click',()=>openV(3,$('kopen')));
+  ov.addEventListener('click',e=>{if(!vs.contains(e.target)&&!e.target.closest('.vnav'))closeV()});
+  let px=0,py=0;
+  vs.addEventListener('pointerdown',e=>{px=e.clientX;py=e.clientY});
+  vs.addEventListener('pointerup',e=>{
+    const dx=e.clientX-px;
+    if(!vs.classList.contains('open')){clearTimeout(tm);vs.classList.add('open');ov.classList.add('ready');return}
+    if(Math.abs(dx)>40){turn(dx<0?1:-1);return}
+    const r=rpg.getBoundingClientRect();turn(e.clientX>=r.left?1:-1);
+  });
+  $('vnext').addEventListener('click',()=>turn(1));$('vprev').addEventListener('click',()=>turn(-1));
+  $('vx').addEventListener('click',closeV);
+  addEventListener('keydown',e=>{if(!ov.classList.contains('show'))return;if(e.key==='Escape')closeV();if(e.key==='ArrowRight')turn(1);if(e.key==='ArrowLeft')turn(-1)});
+
+  /* Arranque */
+  const st=store.get('gb-theme');if(st)root.dataset.theme=st;
+  setLang(store.get('gb-lang')||'es');mark();
+}
+</script>
+</body>
+</html>
